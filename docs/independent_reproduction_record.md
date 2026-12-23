@@ -12,10 +12,10 @@
 | 對照執行者 | 黄琬鎔（主要作者，用於比對與修正） |
 | 日期 | 2026-12-22 晚間至 2026-12-23 凌晨 |
 | 來源 | GitHub 私人 repo `115-1_StatSoft_G21`（2026-12-22 重新建立） |
-| 版本 | 第一輪：commit `fa4ee37`（Initial commit）；最終輪：commit `7ff4e49`（移除 setwd 之後）【請確認】；`final-v1.0` 標籤尚未建立 |
+| 版本 | 第一輪：commit `fa4ee37`（Initial commit）；最終輪：commit `7ff4e49` 之後（已移除 setwd）的 GitHub 版本；交件版本為標籤 `final-v1.0` |
 | 測試者電腦 | Windows（NT 10.0.26300）、Windows PowerShell 5.1.26100、Node.js v26.15.1；系統預設 Python 3.15.3，專案環境以 `py -3.13 -m venv .venv` 建立（Python 3.13）；R 4.6.0（2026-04-24 ucrt） |
 | 資料夾 | 前幾輪：`C:\statsoft_repro\G21_budget_sim`；最終輪：`C:\Users\ASUS\Downloads\115-1_StatSoft_G21`（自 GitHub 取得修正後版本） |
-| 資料 C、D | 不在 repo 中，依 README「資料 C、D 的取得方式」另行下載並放入 `data\raw\`【請確認 SHA-256 與 README 相同】 |
+| 資料 C、D | 不在 repo 中，依 README「資料 C、D 的取得方式」另行下載並放入 `data\raw\`；清理後 2,555 天、84 個完整月份，與作者端相同 |
 
 ## 二、執行過程、錯誤與修正
 

@@ -11,10 +11,10 @@
 | 項目 | 位置 |
 |---|---|
 | 網頁計算機 | `site/calculator.html`：填本月預算、今天日期、到今天已經花了，即得超支機率、月底支出 90% 區間與分布圖。可展開「類別（選填）」，勾選類別並填**本月預計**在該類別的總金額，或新增自訂類別。雙擊即可開啟，不需要伺服器 |
-| 組別首頁 | 【G21/index.htm 網址】 |
+| 組別首頁 | 課程伺服器 `G21/index.htm`（網址依教師公告；內容與本 repo 標籤 `final-v1.0` 同版） |
 | 報告 | `docs/report/報告.docx`、`報告.pdf`（網站版檔名 `G21_Report.docx`／`.pdf`） |
-| 簡報 | 【G21_Slides.pptx／.pdf 連結】 |
-| 影片與字幕 | 【Google 雲端硬碟連結】；字幕 `G21_Video.srt` |
+| 簡報 | 網站 `G21/slides/G21_Slides.pptx`、`G21_Slides.pdf` |
+| 影片與字幕 | 網站本地端 `G21/media/G21_Video.mp4`；備援：[Google 雲端硬碟](https://drive.google.com/file/d/1nNBpcQM_I6zozIKcJawx49K6-AT9szBO/view?usp=sharing)；字幕 `G21_Video.srt`、文字稿 `G21_script.md` |
 
 ## 成員與分工
 
@@ -41,11 +41,11 @@
 
 | 代號 | 來源 | 授權 | 下載日 | SHA-256 前 16 碼 | 公開 repo |
 |---|---|---|---|---|---|
-| A | [Kaggle ismetsemedov〈Personal Budget Transactions Dataset〉](https://www.kaggle.com/datasets/ismetsemedov/personal-budget-transactions-dataset) | Apache 2.0 | 【待填】 | `283c388833b83cfb` | 附原始檔 |
-| B | [Kaggle artemkabseu〈Financial Transactions Dataset (Expenses & Income)〉](https://www.kaggle.com/datasets/artemkabseu/financial-transactions-dataset-expenses-and-income) | CC0 | 【待填】 | `549d1e590ac4b88f` | 附原始檔 |
-| C | [Kaggle daverowelvalois〈My Expenses Dataset〉](https://www.kaggle.com/datasets/daverowelvalois/my-expenses-dataset) | Other，說明未載明條件 | 【待填】 | `b80fb69e7dff3f49` | **不附**，見下方取得方式 |
-| D | [GitHub Jayita11/Personal-Expense-Tracker-Excel](https://github.com/Jayita11/Personal-Expense-Tracker-Excel/blob/main/Dataset.xlsx) | 未標示授權 | 【待填】 | `0e5daa7b2597339b` | **不附**，見下方取得方式 |
-| 換算基準 | [行政院主計總處 114 年家庭收支調查報告](https://ws.dgbas.gov.tw/win/fies/a11.asp?year=114)，第 1、14 表 | 政府資料開放授權條款【請確認】 | 【待填】 | `dc05492e65ecf894`、`229a110fb9089dfd` | 附檔 |
+| A | [Kaggle ismetsemedov〈Personal Budget Transactions Dataset〉](https://www.kaggle.com/datasets/ismetsemedov/personal-budget-transactions-dataset) | Apache 2.0 | 2026/11/23 | `283c388833b83cfb` | 附原始檔 |
+| B | [Kaggle artemkabseu〈Financial Transactions Dataset (Expenses & Income)〉](https://www.kaggle.com/datasets/artemkabseu/financial-transactions-dataset-expenses-and-income) | CC0 | 2026/11/23 | `549d1e590ac4b88f` | 附原始檔 |
+| C | [Kaggle daverowelvalois〈My Expenses Dataset〉](https://www.kaggle.com/datasets/daverowelvalois/my-expenses-dataset) | Other，說明未載明條件 | 2026/11/23 | `b80fb69e7dff3f49` | **不附**，見下方取得方式 |
+| D | [GitHub Jayita11/Personal-Expense-Tracker-Excel](https://github.com/Jayita11/Personal-Expense-Tracker-Excel/blob/main/Dataset.xlsx) | 未標示授權 | 2026/11/23 | `0e5daa7b2597339b` | **不附**，見下方取得方式 |
+| 換算基準 | [行政院主計總處 114 年家庭收支調查報告](https://ws.dgbas.gov.tw/win/fies/a11.asp?year=114)，第 1、14 表 | 政府資料開放授權條款－第1版 (OGDL-Taiwan-1.0) | 2026/12/12 | `dc05492e65ecf894`、`229a110fb9089dfd` | 附檔 |
 
 A 的授權說明與修改紀錄見 `data/raw/NOTICE.md`；欄位說明見 `docs/data_dictionary.md`；授權清單見 `docs/licenses.md`。
 
@@ -161,11 +161,11 @@ R 與 Python 的亂數產生器不同，相同種子也不會得到相同序列�
 
 | 日期 | 測試者 | 環境 | 版本 | 指令 | 結果與修正 |
 |---|---|---|---|---|---|
-| 2026-12-07 | 【姓名】 | Windows 11、Python 3.15.2、PowerShell | 第一版 | 依 README 逐行執行 | `01_clean.py` 輸出與原始執行完全相同 |
+| 2026-12-07 | 黄琬鎔 | Windows 11、Python 3.15.2、PowerShell | 第一版 | 依 README 逐行執行 | `01_clean.py` 輸出與原始執行完全相同 |
 | 2026-12-22 | 黄琬鎔 | Windows 11、R 4.6.1、RStudio | v16 | `source("R/check.R")` | 4 組全部在容差內；第一次從壓縮檔內開啟導致結果無法存檔，改用 `setwd` 後重跑 |
 | 2026-12-22～23 | 湯愛蘭（非主要作者） | Windows、PowerShell 5.1、Node.js v26.15.1 | GitHub 版本（commit `fa4ee37`，Initial commit） | `python -m pytest tests -q`、`.\repro.ps1` | 第一次 93 passed、2 failed（CRLF 換行使測試抽取 JavaScript 失敗）；R 因檔案內寫死作者路徑 `setwd` 而中止。修正測試抽取方式並刪除 `setwd`，未改測試條件。詳見 `docs/independent_reproduction_record.md` |
 | 2026-12-23 | 黄琬鎔（對照） | Windows 11、Node.js（新安裝） | 同上 | `python -m pytest tests -q` | 未裝 Node.js 時 1 failed（一項測試缺少略過條件），修正並安裝 Node.js 後 95 passed |
-| 2026-12-23 | 湯愛蘭（最終） | Windows、Python 3.13（venv）、R 4.6.0、Node.js v26.15.1 | 修正後的 GitHub 版本（commit `7ff4e49`【請確認】） | `run_all.bat`、`Rscript R\check.R` | **通過**：95 passed；R `check.R` 4／4 TRUE；`backtest.R` 逐來源比對 39／40 組在容差內（D 第 10 天差 0.0108，D 只有 6 個測試月） |
+| 2026-12-23 | 湯愛蘭（最終） | Windows、Python 3.13（venv）、R 4.6.0、Node.js v26.15.1 | 修正後的 GitHub 版本（commit `7ff4e49` 之後，已移除 setwd） | `run_all.bat`、`Rscript R\check.R` | **通過**：95 passed；R `check.R` 4／4 TRUE；`backtest.R` 逐來源比對 39／40 組在容差內（D 第 10 天差 0.0108，D 只有 6 個測試月） |
 
 ## 已知問題
 
@@ -194,8 +194,8 @@ R 與 Python 的亂數產生器不同，相同種子也不會得到相同序列�
 | 項目 | 內容 |
 |---|---|
 | 標籤 | `final-v1.0` |
-| commit SHA | 【建立 `final-v1.0` 標籤後填入】 |
+| commit SHA | 以 GitHub 標籤 `final-v1.0` 指向的 commit 為準（網站「程式與資料」列出 7 碼） |
 | ZIP 備份 | `115-1_StatSoft_G21_Final_v1.zip`：打上標籤後執行 `python python/12_make_public_zip.py` 產生（與標籤同版；不含資料 C、D、`data/processed/`、四份資料版計算機，逐月預測檔只留 A、B） |
 | 變更紀錄 | 第一版（2026-12-03）：逐日抽樣模擬、回測、網頁；第二版：機率版基準、逐月抽樣、區塊 bootstrap；第三版（2026-12-16）：消費類別計算機、類別模式驗證、報告產生；2026-12-21：時間切點修正、分條件涵蓋率；v15（2026-12-22）：類別金額改為「本月預計」、06 資料夾修正；v16（2026-12-22）：分來源回測與樣本數限制 |
 
-程式授權：【例如 MIT，與 `docs/licenses.md` 一致】。AI 使用揭露：`docs/ai_disclosure.md`。
+程式授權：程式未另附開源授權，保留所有權利，僅供課程評閱與瀏覽（與 `docs/licenses.md` 一致）。AI 使用揭露：`docs/ai_disclosure.md`。

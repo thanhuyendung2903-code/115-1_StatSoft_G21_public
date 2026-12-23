@@ -13,10 +13,10 @@
 
 | 工具 | 操作者 | 主要用途 | 費用 | 紀錄來源 |
 |---|---|---|---|---|
-| ChatGPT（OpenAI，網頁版；模型版本【請確認】） | 湯愛蘭 | 專案剖析、依指引嚴格審查（v3、v14）、統計修正 v4、計算機類別功能 v7–v12、資料警告定位、合成資料、授權文字草稿 | 免費版，無額外費用 | 對話紀錄檔「ChatGPT」段 |
+| ChatGPT（OpenAI，網頁版；GPT-6） | 湯愛蘭 | 專案剖析、依指引嚴格審查（v3、v14）、統計修正 v4、計算機類別功能 v7–v12、資料警告定位、合成資料、授權文字草稿 | 免費版，無額外費用 | 對話紀錄檔「ChatGPT」段 |
 | Claude（Anthropic，claude.ai；依原紀錄為 Claude Sonnet 5.5） | 湯愛蘭 | 重寫模擬器與回測（budget_sim_v2）、套回網頁版面、依指引整理成果包、消費類別計算機（v3）、v12 問題盤點、補入組別紀錄（v13） | 免費版，無額外費用 | 對話紀錄檔「Claude」段 |
-| Gemini（Google，網頁版；模型版本【請確認】） | 湯愛蘭 | 評估 ChatGPT 的分析、說明交叉驗證、尋找資料集、判斷成果路線、起草提案表格 | 免費版，無額外費用 | 對話紀錄檔「Gemini」段 |
-| Claude（Anthropic，claude.ai；本段對話目前為 Claude Opus 5.5 | 黄琬鎔 | 第一版分析流程（Python＋R）、資料檢查 skill、計算機、授權查核、報告／簡報／講稿／README／網站、v14 檢查、v15 類別邏輯修正、v16 分來源回測 | 付費方案 Pro；由【黄琬鎔】個人訂閱） | Claude 對話 B（分享連結：https://claude.ai/share/63bac679-86af-4981-a802-c216b071c245） |
+| Gemini（Google，網頁版；Gemini Hydrogen） | 湯愛蘭 | 評估 ChatGPT 的分析、說明交叉驗證、尋找資料集、判斷成果路線、起草提案表格 | 免費版，無額外費用 | 對話紀錄檔「Gemini」段 |
+| Claude（Anthropic，claude.ai；本段對話目前為 Claude Opus 5.5 | 黄琬鎔 | 第一版分析流程（Python＋R）、資料檢查 skill、計算機、授權查核、報告／簡報／講稿／README／網站、v14 檢查、v15 類別邏輯修正、v16 分來源回測 | 付費方案 Pro；由黄琬鎔個人訂閱） | Claude 對話 B（分享連結：https://claude.ai/share/63bac679-86af-4981-a802-c216b071c245） |
 
 ## 2. 協作流程
 
@@ -30,7 +30,7 @@
 
 ## 3. 協作紀錄總表
 
-編號：C＝Claude 對話 B、K＝對話紀錄檔中的 Claude、P＝ChatGPT、G＝Gemini。日期有「約」字的，是依檔名、版本與上下文推定，【請組員確認】。
+編號：C＝Claude 對話 B、K＝對話紀錄檔中的 Claude、P＝ChatGPT、G＝Gemini。日期有「約」字的，是依檔名、版本與上下文推定。
 
 | 編號 | 日期 | 工具 | 原始提示（節錄） | AI 主要產出 | 人的決定與理由 | 驗證 |
 |---|---|---|---|---|---|---|
@@ -39,7 +39,7 @@
 | C03 | 2026-12-03～05 | Claude（B） | 「nguồn và giấy phép phải làm sao」、「license other thì sao」、「trừ link đầu mình không dùng đến」<br>中譯：「資料來源和授權要怎麼處理？」、「授權寫 Other 的話怎麼辦？」、「除了第一個連結，我們不會用到」 | 逐一查核四份資料的授權；C 為 Other（無條款）、D 未標示授權，建議不重新散布 | **組員決定**：不使用第一個連結的資料；C、D 原始檔不公開，只放連結（`.gitignore`） | 人工打開 Kaggle／GitHub 頁面核對 |
 | C04 | 2026-12-03 | Claude（B） | 「có」（同意建立 skill）<br>中譯：「好」 | `budget-data-check` skill：分析前檢查類別對照與合併列數，有 FAIL 就停止；正常與故意做壞的資料各跑一次 | 採納。skill 擋下重複類別造成的 169 列膨脹 | `docs/skill_runs/`、`tests/test_skill_data_check.py` |
 | C05 | 2026-12-05～07 | Claude（B） | 「bạn tóm tắt lại… file word bằng tiếng trung phồn thể」、Windows 執行錯誤截圖<br>中譯：「請你整理成…繁體中文的 Word 檔」 | 進度報告 Word；Windows 安裝與執行問題排除 | 採納。問題與解法寫進 README「已知問題」 | 組員在 Windows 依 README 重跑，`01_clean.py` 輸出一致 |
-| G01 | 約 2026-11～12 | Gemini | 「Please take the main research of my project than use this page to write… You are a collge student, write in chinese and fill into the table」、「Please find files that fit this requirements」、「What is this? And why do I need it?」（交叉驗證）<br>中譯：「請根據我專題的主要研究，用這一頁來寫…你是大學生，用中文寫並填進表格」、「請找符合這些條件的檔案」、「這是什麼？為什麼我需要它？」 | 提案表格草稿、資料集網站與候選資料、交叉驗證說明、成果路線判斷（資料分析為主） | 【請填：提案採納了哪些、改了哪些】。未採用 Gemini 推薦的新資料集 | 組員對照指引第 01 節 |
+| G01 | 約 2026-11～12 | Gemini | 「Please take the main research of my project than use this page to write… You are a collge student, write in chinese and fill into the table」、「Please find files that fit this requirements」、「What is this? And why do I need it?」（交叉驗證）<br>中譯：「請根據我專題的主要研究，用這一頁來寫…你是大學生，用中文寫並填進表格」、「請找符合這些條件的檔案」、「這是什麼？為什麼我需要它？」 | 提案表格草稿、資料集網站與候選資料、交叉驗證說明、成果路線判斷（資料分析為主） | 以草稿為起點；研究問題由原草案的單月超支、跨 12 個月存款耗盡與緊急預備金，收斂為單月尺度（見報告表 8E 第 1 項）。未採用 Gemini 推薦的新資料集 | 組員對照指引第 01 節 |
 | P01 | 約 2026-12-13 | ChatGPT | 「Please help me to analyze what this folder is analyzing and give a list of problems」<br>中譯：「請幫我分析這個資料夾在分析什麼，並列出問題清單」 | 專案剖析與約 20 項問題（研究問題太廣、獨立性假設、樣本少等） | 採納，作為改版依據 | 交給 Gemini 評估（G02） |
 | G02 | 約 2026-12-13 | Gemini | 「This is chatgpt answers, what do you think about it? Do you support it?」<br>中譯：「這是 ChatGPT 的回答，你怎麼看？你支持嗎？」 | 支持大部分問題，建議聚焦一個方法實驗 | 採納「聚焦預測準確度」的方向 | — |
 | K01 | 2026-12-14 | Claude（紀錄檔） | 「I want to use this file as cross validate. Please generate new budget simulator and make it as a folder. Please fix the problems for me so the simulator can be accurate and logic.」<br>中譯：「我想用這個檔案做交叉驗證。請產生新的預算模擬器並做成資料夾，並幫我修正問題，讓模擬器準確又合乎邏輯。」 | budget_sim_v2：先抽月份再抽天、機率版線性外推基準；測試星期、週區塊、近期視窗抽樣 | 採納逐月抽樣（涵蓋率 86%→91%）與公平基準。**拒絕**星期、週區塊、近期視窗抽樣：回測沒有明顯改善 | 回測 Brier 與涵蓋率 |
@@ -49,7 +49,7 @@
 | C06 | 2026-12-12～17 | Claude（B） | 「có」（報告大綱）、「viết giúp mình một bản giải thích từng file trong zip bằng tiếng anh」、「muốn làm video… sẽ nói gì」、「có」（簡報）<br>中譯：「好」、「幫我寫一份英文說明，解釋 zip 裡的每個檔案」、「想做影片…要講什麼」、「好」 | 報告草稿、英文程式說明、影片腳本、14 張簡報 | 採納為草稿，數字由組員對照程式輸出 | 數字對照 `output/` |
 | P02 | 約 2026-12-17 | ChatGPT | 「Please check whether there are some problems for the project and whether it's already fullfill the guidelines (strictly check and give list)」<br>中譯：「請檢查專題有沒有問題、是否已符合指引（嚴格檢查並列出清單）」 | v3 不合規清單（時間資料洩漏、涵蓋率過度彙總、R 未執行、缺首頁／簡報／影片等） | 採納。決定保留 v3 為基礎修正，不重做 | — |
 | P03 | 約 2026-12-17 | ChatGPT | 「If there is issue that needs me to solve first by myself, please give the list.」<br>中譯：「如果有需要我自己先處理的問題，請列出清單。」 | 列出必須由組員決定的事項 | **組員決定**：四份資料下載日 2026-12-03；動機為大學生生活費；類別爭議項目的處理。當時曾考慮排除 Job、Hair Cut、Cable、Home、原始 Other，並把 Fines 歸到 Other；2026-12-22 組員**改為全部保留**（見第 4 節） | 人工查核原始頁面 |
-| P04 | 約 2026-12-17 | ChatGPT | 「Please show me the path of the data for these warnings」、「Please partially exclude 25 unusual transactions」<br>中譯：「請告訴我這些警告對應的資料路徑」、「請部分排除那 25 筆異常交易」 | 警告的原始檔路徑與行號：R02（B 的 14 筆零元）、R03（B 的 530 筆疑似重複）、O01-A／B／C（A 7 筆、B 5 筆、C 25 筆大額） | 組員要求部分排除 C 的 25 筆；AI 反問是否只排除其中 Home 類。**尚未定案**【待確認】 | 組員依行號打開原始檔抽查 |
+| P04 | 約 2026-12-17 | ChatGPT | 「Please show me the path of the data for these warnings」、「Please partially exclude 25 unusual transactions」<br>中譯：「請告訴我這些警告對應的資料路徑」、「請部分排除那 25 筆異常交易」 | 警告的原始檔路徑與行號：R02（B 的 14 筆零元）、R03（B 的 530 筆疑似重複）、O01-A／B／C（A 7 筆、B 5 筆、C 25 筆大額） | 組員要求部分排除 C 的 25 筆；AI 反問是否只排除其中 Home 類。2026-12-22 定案：全部保留、不排除（見 `docs/skill_usage_log.md`） | 組員依行號打開原始檔抽查 |
 | P05 | 約 2026-12-17 | ChatGPT | 「What is the difference between these three keys?」<br>中譯：「這三個標準有什麼差別？」 | 說明 Brier、90% 涵蓋率與兩者兼顧的差別 | **組員選擇兩者兼顧**：先看涵蓋率，再比 Brier。因此預設採逐月抽樣（Brier 0.169、涵蓋率 91%），不採 Brier 略低但涵蓋率只有 86% 的逐日抽樣 | 回測結果表 |
 | P06 | 約 2026-12-17 | ChatGPT | 「I want to use this file as cross validate. Please generate new budget simulator and make it as a folder.」（Year14.xls）<br>中譯：「我想用這個檔案做交叉驗證。請產生新的預算模擬器並做成資料夾。」 | 指出 Year14.xls 是年度類別百分比，不能驗證每日預測；工具失敗，未產生資料夾 | **拒絕**當作交叉驗證資料。主計總處 114 年第 1、14 表只用來換算新台幣 | 人工確認檔案結構 |
 | P07 | 2026-12-21 | ChatGPT | 「Please give me correction that I need to do for the pasted text previously. Just write in text, do not correct anything from the folder」、「Please correct my folder and explain how you correct it」<br>中譯：「請針對我之前貼上的內容，告訴我需要做哪些修正。只用文字寫，不要改資料夾裡的任何東西」、「請修正我的資料夾，並說明你怎麼修正」 | v4：修正類別模式的時間資料洩漏（第 10 天 Brier 0.215→0.225）、分條件涵蓋率、術語更正、加入回歸測試 | 採納。接受較差但正確的 0.225 | pytest 32 項通過；`docs/correction_log_2026-12-21.md` |
@@ -63,8 +63,8 @@
 | P12 | 2026-12-22 | ChatGPT | 「Please summarize what you want to fix and what Rolling-origin Backtest is in chinese」<br>中譯：「請用中文整理你建議修正的內容，並說明什麼是滾動起點回測」 | 建議擴大滾動起點回測、分來源呈現、增加真實資料 | 交給 Claude 檢查（C09） | — |
 | C09 | 2026-12-22 | Claude（B） | 「有這個意見，你幫我看看」、「好」 | 指出回測本來就是擴張視窗的滾動起點回測，68 個月已全部使用；固定 12 個月訓練會讓 B、D 沒有測試月。v16：新增分來源回測表、報告限制改寫 | **修改後採納**：採用分來源呈現與樣本數限制；**拒絕**固定 12 個月訓練。結果誠實寫出模擬只在 A、C 勝過基準，在 D 明顯較差 | 95 項測試通過；全新環境重跑 |
 | P13 | 2026-12-22 | ChatGPT | 「Please generate transaction files with these numbers (do not add new transactions to existing files)」<br>中譯：「請用這些數量產生交易檔案（不要在現有檔案中新增交易）」 | 288 個合成月份（seed 20261222），另存，不改原始檔 | **不用於分析**：合成月份不是真實觀測，不能當作新增測試樣本或宣稱準確度提升。v16 沒有使用任何合成資料 | 確認交件專案內沒有合成檔 |
-| P14 | 2026-12-22 | ChatGPT | 「What can I write for license.md」、「Write in chinese but with budget_sim_v14_no_small_large version.」<br>中譯：「license.md 可以寫什麼？」、「用中文寫，但以 budget_sim_v14_no_small_large 版本為準。」 | 授權文件建議分成程式、資料、衍生資料、字型與素材五部分 | 【請填：採納哪些內容】 | 對照 `docs/licenses.md` |
-| C10 | 2026-12-22 | Claude（B） | RStudio 執行畫面截圖 | 判讀 R 檢核：4 個預測日全部在容差內；存檔失敗是因為直接在壓縮檔內開啟 R 檔 | 組員依說明用 `setwd` 重跑【請確認已存出 `r_vs_python.csv`】 | R 4.6.1：0.221／0.214／0.180／0.169，Python 0.220／0.214／0.180／0.168 |
+| P14 | 2026-12-22 | ChatGPT | 「What can I write for license.md」、「Write in chinese but with budget_sim_v14_no_small_large version.」<br>中譯：「license.md 可以寫什麼？」、「用中文寫，但以 budget_sim_v14_no_small_large 版本為準。」 | 授權文件建議分成程式、資料、衍生資料、字型與素材五部分 | 採納分項架構，`docs/licenses.md` 依程式、資料、衍生資料（計算機）、字型分別說明 | 對照 `docs/licenses.md` |
+| C10 | 2026-12-22 | Claude（B） | RStudio 執行畫面截圖 | 判讀 R 檢核：4 個預測日全部在容差內；存檔失敗是因為直接在壓縮檔內開啟 R 檔 | 組員依說明用 `setwd` 重跑，已存出 `output/improved/r_vs_python.csv` | R 4.6.1：0.221／0.214／0.180／0.169，Python 0.220／0.214／0.180／0.168 |
 | C11 | 2026-12-22 | Claude（B） | 「幫我們解釋我們的計算機」、「幫我做這些」（README、舊文件、簡報、講稿與字幕、網站）、本揭露文件 | 依 v16 數字更新 README、簡報、影片講稿與 SRT、G21 網站套件；整理本文件 | 採納為草稿；姓名、連結、授權等由組員填寫 | 檔名規則與連結檢查 |
 
 ## 4. 組員做的重要決定
@@ -114,10 +114,10 @@
 
 1. **工具版本與方案**：ChatGPT、Gemini 的模型版本；Claude 對話 B 的操作者與付費方案名稱。（費用已確認：除 Claude 對話 B 為付費方案外，其餘皆為免費版。）
 2. **類別排除決議（已處理）**：2026-12-22 組員決定全部保留、不改程式，並更正決議紀錄（第 4 節）。附錄 B 的 R04「排除 Job／Hair Cut／Cable／Home／原始 Other；Fines 歸 Other」已改成「全部保留、不排除」。
-3. **O01-C**：C 的 25 筆大額交易要「部分排除」哪些，尚未定案；目前全部保留。
+3. **O01-C（已處理）**：C 的 25 筆大額交易 2026-12-22 定案全部保留、不排除（見 `docs/skill_usage_log.md`）。
 4. **C 的授權（已處理）**：附錄 B 原寫 CC0，已依 Kaggle 頁面與 `docs/licenses.md` 更正為 Other（無條款），不重新散布。
 5. **C、D 是否可公開**：組員曾表示可以公開，但這不是資料提供者的授權。2026-12-23 定案：C、D 不公開；公開網站只放只含 A、B 的計算機（`site/calculator_public.html`），公開 ZIP 由 `python/12_make_public_zip.py` 產生。
 6. **學號**：`docs/meetings_and_roles.md` 與報告產生腳本（`09_make_report.py`）含完整學號，公開前請刪除或遮蔽。
-7. **公開對話紀錄**：〈湯愛蘭用AI對話紀錄.docx〉去識別化後的公開連結【請填】；Claude 對話 B 的分享連結【請填】。
-8. **對應 commit**：各修正版本的 commit SHA【建立 `final-v1.0` 後填入】。
-9. **附錄 B（已處理）**：R01–R11 工具欄已更正為 ChatGPT（2026-12-23）；與本文件編號的對應【可選】。
+7. **對話紀錄**：含私人對話，不公開；提示原文、中譯與採納決策已整理於本文件與附錄 B。
+8. **對應 commit**：以 GitHub 標籤 `final-v1.0` 為交件版本；各修正的 commit 見 repo 歷史。
+9. **附錄 B（已處理）**：R01–R11 工具欄已更正為 ChatGPT（2026-12-23）；

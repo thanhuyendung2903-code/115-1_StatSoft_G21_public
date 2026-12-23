@@ -2,7 +2,7 @@
 見 data_dictionary.md 與 repro/data/raw/NOTICE.md。
 公開範圍（2026-12-23 定案）：資料 C、D 視為**不可公開**。公開網站與公開 ZIP 只放只含 A、B 的計算機 `site/calculator_public.html`（網站上檔名為 `assets/calculator.html`）。
 字型：Google Fonts（Inter、Space Grotesk、Noto Sans TC）。
-程式授權：【待填】
+程式授權：程式未另附開源授權，保留所有權利，僅供課程評閱與瀏覽。
 
 補充（2026-12-16）：site/calculator.html 內嵌「各類別每日支出（已標準化）」，其中含由資料 C、D 彙整的數值；這兩份資料不得重新散布。（2026-12-23 起改為另產生只含 A、B 的公開版，見下方定案。）
 
